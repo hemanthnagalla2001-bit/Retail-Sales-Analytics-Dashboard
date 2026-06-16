@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Retail Sales Analytics Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Retail Sales Analytics Dashboard</h1>
+        <p class="subtitle">Revenue, products, customer segments and inventory planning at a glance</p>
+    </header>
+
+    {% if not ready %}
+    <main>
+        <div class="card warning">
+            <h2>Data pipeline not yet run</h2>
+            <p>{{ message }}</p>
+        </div>
+    </main>
+    {% else %}
+    <main>
+        <section class="kpi-grid">
+            <div class="kpi-card">
+                <span class="kpi-label">Total Revenue</span>
+                <span class="kpi-value">${{ "{:,.2f}".format(summary.total_revenue) }}</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-label">Total Transactions</span>
+                <span class="kpi-value">{{ "{:,}".format(summary.total_transactions) }}</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-label">Units Sold</span>
+                <span class="kpi-value">{{ "{:,}".format(summary.total_units_sold) }}</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-label">Average Order Value</span>
+                <span class="kpi-value">${{ "{:,.2f}".format(summary.average_order_value) }}</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-label">Latest Month Growth</span>
+                <span class="kpi-value">{{ summary.latest_month_revenue_growth_pct }}%</span>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Revenue Trend (last 12 months)</h2>
+            <table>
+                <thead>
+                    <tr><th>Month</th><th>Revenue</th><th>Transactions</th><th>Units Sold</th><th>Growth %</th></tr>
+                </thead>
+                <tbody>
+                    {% for row in monthly %}
+                    <tr>
+                        <td>{{ row.month }}</td>
+                        <td>${{ "{:,.2f}".format(row.revenue) }}</td>
+                        <td>{{ row.transactions }}</td>
+                        <td>{{ row.units_sold }}</td>
+                        <td>{{ row.revenue_growth_pct }}%</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </section>
+
+        <div class="panel-row">
+            <section class="panel half">
+                <h2>Top Products by Revenue</h2>
+                <table>
+                    <thead><tr><th>Product</th><th>Category</th><th>Units Sold</th><th>Revenue</th></tr></thead>
+                    <tbody>
+                        {% for p in top_products %}
+                        <tr>
+                            <td>{{ p.product_name }}</td>
+                            <td>{{ p.category }}</td>
+                            <td>{{ p.units_sold }}</td>
+                            <td>${{ "{:,.2f}".format(p.revenue) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="panel half">
+                <h2>Customer Segments</h2>
+                <table>
+                    <thead><tr><th>Segment</th><th>Customers</th><th>Total Spent</th></tr></thead>
+                    <tbody>
+                        {% for s in segments %}
+                        <tr>
+                            <td>{{ s.segment }}</td>
+                            <td>{{ s.customer_count }}</td>
+                            <td>${{ "{:,.2f}".format(s.total_spent) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <section class="panel">
+            <h2>Inventory Forecast (next 3 months)</h2>
+            <table>
+                <thead><tr><th>Month</th><th>Forecast Revenue</th></tr></thead>
+                <tbody>
+                    {% for f in forecast %}
+                    <tr>
+                        <td>{{ f.month }}</td>
+                        <td>${{ "{:,.2f}".format(f.revenue) }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </section>
+    </main>
+    {% endif %}
+
+    <footer>
+        <p>Retail Sales Analytics Dashboard</p>
+    </footer>
+</body>
+</html>
