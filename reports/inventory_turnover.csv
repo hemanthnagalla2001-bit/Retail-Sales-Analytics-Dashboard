@@ -1,0 +1,91 @@
+product_id,units_sold,avg_stock_on_hand,product_name,category,turnover_ratio
+P0057,825,46.5,Action Figures Toys Item 57,Toys,17.74
+P0058,724,54.375,Smartphones Electronics Item 58,Electronics,13.31
+P0048,741,60.5,Skincare Beauty Item 48,Beauty,12.25
+P0064,812,67.25,Cookware Home Item 64,Home & Kitchen,12.07
+P0047,758,63.5,Kids Apparel Item 47,Apparel,11.94
+P0001,811,70.75,Men Apparel Item 1,Apparel,11.46
+P0062,802,71.25,Men Apparel Item 62,Apparel,11.26
+P0003,666,60.375,Skincare Beauty Item 3,Beauty,11.03
+P0041,707,66.0,Appliances Home Item 41,Home & Kitchen,10.71
+P0079,808,80.25,Men Apparel Item 79,Apparel,10.07
+P0017,712,70.75,Audio Electronics Item 17,Electronics,10.06
+P0046,732,74.25,Fragrance Beauty Item 46,Beauty,9.86
+P0049,729,74.125,Snacks Grocery Item 49,Grocery,9.83
+P0072,761,80.25,Men Apparel Item 72,Apparel,9.48
+P0055,728,81.25,Outdoor Play Toys Item 55,Toys,8.96
+P0031,776,87.875,Appliances Home Item 31,Home & Kitchen,8.83
+P0002,742,87.375,Furniture Home Item 2,Home & Kitchen,8.49
+P0075,722,85.25,Educational Toys Item 75,Toys,8.47
+P0071,820,97.125,Fragrance Beauty Item 71,Beauty,8.44
+P0016,725,86.0,Laptops Electronics Item 16,Electronics,8.43
+P0069,790,94.125,Snacks Grocery Item 69,Grocery,8.39
+P0089,756,90.25,Laptops Electronics Item 89,Electronics,8.38
+P0040,745,89.375,Women Apparel Item 40,Apparel,8.34
+P0025,708,86.375,Makeup Beauty Item 25,Beauty,8.2
+P0024,761,92.875,Makeup Beauty Item 24,Beauty,8.19
+P0022,742,90.625,Fitness Sports Item 22,Sports,8.19
+P0043,607,74.375,Outdoor Sports Item 43,Sports,8.16
+P0010,791,98.25,Kids Apparel Item 10,Apparel,8.05
+P0039,799,99.75,Outdoor Sports Item 39,Sports,8.01
+P0084,733,91.75,Educational Toys Item 84,Toys,7.99
+P0011,733,92.375,Cookware Home Item 11,Home & Kitchen,7.94
+P0054,772,98.75,Kids Apparel Item 54,Apparel,7.82
+P0090,750,96.25,Laptops Electronics Item 90,Electronics,7.79
+P0050,765,99.125,Decor Home Item 50,Home & Kitchen,7.72
+P0086,740,97.25,Decor Home Item 86,Home & Kitchen,7.61
+P0042,765,102.625,Appliances Home Item 42,Home & Kitchen,7.45
+P0009,720,97.25,Fragrance Beauty Item 9,Beauty,7.4
+P0029,752,102.125,Fragrance Beauty Item 29,Beauty,7.36
+P0078,726,98.625,Furniture Home Item 78,Home & Kitchen,7.36
+P0027,723,98.625,Fragrance Beauty Item 27,Beauty,7.33
+P0045,750,102.875,Makeup Beauty Item 45,Beauty,7.29
+P0012,665,91.375,Cycling Sports Item 12,Sports,7.28
+P0008,736,101.625,Haircare Beauty Item 8,Beauty,7.24
+P0066,722,100.0,Outdoor Play Toys Item 66,Toys,7.22
+P0081,776,108.125,Team Sports Sports Item 81,Sports,7.18
+P0053,663,93.375,Decor Home Item 53,Home & Kitchen,7.1
+P0030,676,95.625,Furniture Home Item 30,Home & Kitchen,7.07
+P0082,775,109.625,Women Apparel Item 82,Apparel,7.07
+P0070,731,103.875,Footwear Apparel Item 70,Apparel,7.04
+P0051,767,109.125,Team Sports Sports Item 51,Sports,7.03
+P0088,731,104.375,Audio Electronics Item 88,Electronics,7.0
+P0065,786,112.625,Men Apparel Item 65,Apparel,6.98
+P0035,749,107.625,Furniture Home Item 35,Home & Kitchen,6.96
+P0036,714,103.25,Cookware Home Item 36,Home & Kitchen,6.92
+P0067,723,105.125,Outdoor Play Toys Item 67,Toys,6.88
+P0073,699,101.875,Fragrance Beauty Item 73,Beauty,6.86
+P0004,774,113.25,Team Sports Sports Item 4,Sports,6.83
+P0052,589,86.25,Beverages Grocery Item 52,Grocery,6.83
+P0032,766,112.625,Beverages Grocery Item 32,Grocery,6.8
+P0007,778,114.375,Accessories Electronics Item 7,Electronics,6.8
+P0056,770,114.5,Team Sports Sports Item 56,Sports,6.72
+P0026,728,109.125,Men Apparel Item 26,Apparel,6.67
+P0061,728,111.25,Decor Home Item 61,Home & Kitchen,6.54
+P0087,761,116.5,Outdoor Sports Item 87,Sports,6.53
+P0037,771,118.625,Staples Grocery Item 37,Grocery,6.5
+P0068,696,107.25,Audio Electronics Item 68,Electronics,6.49
+P0074,705,108.625,Audio Electronics Item 74,Electronics,6.49
+P0059,732,113.0,Haircare Beauty Item 59,Beauty,6.48
+P0018,665,104.0,Makeup Beauty Item 18,Beauty,6.39
+P0044,738,116.625,Footwear Apparel Item 44,Apparel,6.33
+P0085,705,111.625,Smartphones Electronics Item 85,Electronics,6.32
+P0077,737,116.875,Appliances Home Item 77,Home & Kitchen,6.31
+P0028,712,113.25,Team Sports Sports Item 28,Sports,6.29
+P0023,727,117.0,Accessories Electronics Item 23,Electronics,6.21
+P0076,757,122.0,Accessories Electronics Item 76,Electronics,6.2
+P0038,738,120.75,Board Games Toys Item 38,Toys,6.11
+P0019,736,121.0,Staples Grocery Item 19,Grocery,6.08
+P0020,752,124.375,Organic Grocery Item 20,Grocery,6.05
+P0080,667,111.375,Educational Toys Item 80,Toys,5.99
+P0033,714,120.125,Furniture Home Item 33,Home & Kitchen,5.94
+P0014,703,119.5,Staples Grocery Item 14,Grocery,5.88
+P0034,749,129.125,Fragrance Beauty Item 34,Beauty,5.8
+P0063,648,119.25,Board Games Toys Item 63,Toys,5.43
+P0083,702,132.25,Action Figures Toys Item 83,Toys,5.31
+P0013,738,140.375,Haircare Beauty Item 13,Beauty,5.26
+P0060,681,132.0,Haircare Beauty Item 60,Beauty,5.16
+P0021,716,142.875,Appliances Home Item 21,Home & Kitchen,5.01
+P0005,680,137.625,Staples Grocery Item 5,Grocery,4.94
+P0015,664,148.0,Action Figures Toys Item 15,Toys,4.49
+P0006,617,146.75,Board Games Toys Item 6,Toys,4.2

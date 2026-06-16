@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,revenue,order_count
+P0089,Laptops Electronics Item 89,Electronics,756,971785.33,247
+P0007,Accessories Electronics Item 7,Electronics,778,886983.07,255
+P0074,Audio Electronics Item 74,Electronics,705,870023.4,228
+P0088,Audio Electronics Item 88,Electronics,731,756736.8,248
+P0076,Accessories Electronics Item 76,Electronics,757,700870.97,246
+P0023,Accessories Electronics Item 23,Electronics,727,674305.51,241
+P0058,Smartphones Electronics Item 58,Electronics,724,502930.98,241
+P0042,Appliances Home Item 42,Home & Kitchen,765,384832.08,257
+P0078,Furniture Home Item 78,Home & Kitchen,726,376702.0,242
+P0068,Audio Electronics Item 68,Electronics,696,374936.86,227

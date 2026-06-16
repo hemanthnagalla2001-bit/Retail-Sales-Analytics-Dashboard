@@ -1,0 +1,91 @@
+product_id,product_name,category,sub_category,unit_price,supplier
+P0001,Men Apparel Item 1,Apparel,Men,84.61,Coastal Sourcing Inc
+P0002,Furniture Home Item 2,Home & Kitchen,Furniture,422.96,Coastal Sourcing Inc
+P0003,Skincare Beauty Item 3,Beauty,Skincare,117.2,NorthStar Distribution
+P0004,Team Sports Sports Item 4,Sports,Team Sports,316.57,Coastal Sourcing Inc
+P0005,Staples Grocery Item 5,Grocery,Staples,28.12,Pacific Trade Co
+P0006,Board Games Toys Item 6,Toys,Board Games,139.38,BlueOak Wholesale
+P0007,Accessories Electronics Item 7,Electronics,Accessories,1241.23,Meridian Imports
+P0008,Haircare Beauty Item 8,Beauty,Haircare,31.13,NorthStar Distribution
+P0009,Fragrance Beauty Item 9,Beauty,Fragrance,100.18,NorthStar Distribution
+P0010,Kids Apparel Item 10,Apparel,Kids,138.87,Meridian Imports
+P0011,Cookware Home Item 11,Home & Kitchen,Cookware,537.48,Anchor Point Trading
+P0012,Cycling Sports Item 12,Sports,Cycling,85.91,BlueOak Wholesale
+P0013,Haircare Beauty Item 13,Beauty,Haircare,22.74,NorthStar Distribution
+P0014,Staples Grocery Item 14,Grocery,Staples,45.2,BlueOak Wholesale
+P0015,Action Figures Toys Item 15,Toys,Action Figures,58.72,BlueOak Wholesale
+P0016,Laptops Electronics Item 16,Electronics,Laptops,316.63,Summit Goods Ltd
+P0017,Audio Electronics Item 17,Electronics,Audio,371.29,Summit Goods Ltd
+P0018,Makeup Beauty Item 18,Beauty,Makeup,55.27,Pacific Trade Co
+P0019,Staples Grocery Item 19,Grocery,Staples,20.12,Meridian Imports
+P0020,Organic Grocery Item 20,Grocery,Organic,48.68,Coastal Sourcing Inc
+P0021,Appliances Home Item 21,Home & Kitchen,Appliances,414.26,BlueOak Wholesale
+P0022,Fitness Sports Item 22,Sports,Fitness,87.96,Coastal Sourcing Inc
+P0023,Accessories Electronics Item 23,Electronics,Accessories,1010.68,Coastal Sourcing Inc
+P0024,Makeup Beauty Item 24,Beauty,Makeup,94.78,Evergreen Supply
+P0025,Makeup Beauty Item 25,Beauty,Makeup,21.08,Evergreen Supply
+P0026,Men Apparel Item 26,Apparel,Men,123.63,Meridian Imports
+P0027,Fragrance Beauty Item 27,Beauty,Fragrance,92.97,Evergreen Supply
+P0028,Team Sports Sports Item 28,Sports,Team Sports,225.9,NorthStar Distribution
+P0029,Fragrance Beauty Item 29,Beauty,Fragrance,8.54,BlueOak Wholesale
+P0030,Furniture Home Item 30,Home & Kitchen,Furniture,140.53,BlueOak Wholesale
+P0031,Appliances Home Item 31,Home & Kitchen,Appliances,151.85,Coastal Sourcing Inc
+P0032,Beverages Grocery Item 32,Grocery,Beverages,18.32,Anchor Point Trading
+P0033,Furniture Home Item 33,Home & Kitchen,Furniture,340.86,Meridian Imports
+P0034,Fragrance Beauty Item 34,Beauty,Fragrance,81.4,Summit Goods Ltd
+P0035,Furniture Home Item 35,Home & Kitchen,Furniture,112.68,Coastal Sourcing Inc
+P0036,Cookware Home Item 36,Home & Kitchen,Cookware,67.68,Coastal Sourcing Inc
+P0037,Staples Grocery Item 37,Grocery,Staples,11.35,Summit Goods Ltd
+P0038,Board Games Toys Item 38,Toys,Board Games,27.09,Summit Goods Ltd
+P0039,Outdoor Sports Item 39,Sports,Outdoor,158.6,Summit Goods Ltd
+P0040,Women Apparel Item 40,Apparel,Women,117.15,Evergreen Supply
+P0041,Appliances Home Item 41,Home & Kitchen,Appliances,84.03,NorthStar Distribution
+P0042,Appliances Home Item 42,Home & Kitchen,Appliances,546.52,Summit Goods Ltd
+P0043,Outdoor Sports Item 43,Sports,Outdoor,387.98,BlueOak Wholesale
+P0044,Footwear Apparel Item 44,Apparel,Footwear,131.87,Coastal Sourcing Inc
+P0045,Makeup Beauty Item 45,Beauty,Makeup,16.08,BlueOak Wholesale
+P0046,Fragrance Beauty Item 46,Beauty,Fragrance,57.41,Meridian Imports
+P0047,Kids Apparel Item 47,Apparel,Kids,108.47,BlueOak Wholesale
+P0048,Skincare Beauty Item 48,Beauty,Skincare,103.51,NorthStar Distribution
+P0049,Snacks Grocery Item 49,Grocery,Snacks,27.06,Meridian Imports
+P0050,Decor Home Item 50,Home & Kitchen,Decor,356.7,NorthStar Distribution
+P0051,Team Sports Sports Item 51,Sports,Team Sports,172.16,NorthStar Distribution
+P0052,Beverages Grocery Item 52,Grocery,Beverages,30.65,Pacific Trade Co
+P0053,Decor Home Item 53,Home & Kitchen,Decor,75.49,Pacific Trade Co
+P0054,Kids Apparel Item 54,Apparel,Kids,39.0,BlueOak Wholesale
+P0055,Outdoor Play Toys Item 55,Toys,Outdoor Play,55.3,Evergreen Supply
+P0056,Team Sports Sports Item 56,Sports,Team Sports,18.89,Pacific Trade Co
+P0057,Action Figures Toys Item 57,Toys,Action Figures,118.5,Summit Goods Ltd
+P0058,Smartphones Electronics Item 58,Electronics,Smartphones,750.52,Meridian Imports
+P0059,Haircare Beauty Item 59,Beauty,Haircare,70.75,Anchor Point Trading
+P0060,Haircare Beauty Item 60,Beauty,Haircare,35.7,Anchor Point Trading
+P0061,Decor Home Item 61,Home & Kitchen,Decor,271.76,Evergreen Supply
+P0062,Men Apparel Item 62,Apparel,Men,150.47,NorthStar Distribution
+P0063,Board Games Toys Item 63,Toys,Board Games,85.34,Pacific Trade Co
+P0064,Cookware Home Item 64,Home & Kitchen,Cookware,408.26,NorthStar Distribution
+P0065,Men Apparel Item 65,Apparel,Men,133.59,Meridian Imports
+P0066,Outdoor Play Toys Item 66,Toys,Outdoor Play,20.62,Evergreen Supply
+P0067,Outdoor Play Toys Item 67,Toys,Outdoor Play,10.42,Pacific Trade Co
+P0068,Audio Electronics Item 68,Electronics,Audio,581.55,BlueOak Wholesale
+P0069,Snacks Grocery Item 69,Grocery,Snacks,20.39,Coastal Sourcing Inc
+P0070,Footwear Apparel Item 70,Apparel,Footwear,59.46,Evergreen Supply
+P0071,Fragrance Beauty Item 71,Beauty,Fragrance,112.65,BlueOak Wholesale
+P0072,Men Apparel Item 72,Apparel,Men,17.63,BlueOak Wholesale
+P0073,Fragrance Beauty Item 73,Beauty,Fragrance,107.54,Anchor Point Trading
+P0074,Audio Electronics Item 74,Electronics,Audio,1340.56,Pacific Trade Co
+P0075,Educational Toys Item 75,Toys,Educational,50.81,Evergreen Supply
+P0076,Accessories Electronics Item 76,Electronics,Accessories,1006.03,Summit Goods Ltd
+P0077,Appliances Home Item 77,Home & Kitchen,Appliances,451.87,NorthStar Distribution
+P0078,Furniture Home Item 78,Home & Kitchen,Furniture,563.04,Anchor Point Trading
+P0079,Men Apparel Item 79,Apparel,Men,151.29,NorthStar Distribution
+P0080,Educational Toys Item 80,Toys,Educational,30.99,BlueOak Wholesale
+P0081,Team Sports Sports Item 81,Sports,Team Sports,86.61,Coastal Sourcing Inc
+P0082,Women Apparel Item 82,Apparel,Women,142.16,BlueOak Wholesale
+P0083,Action Figures Toys Item 83,Toys,Action Figures,25.87,Evergreen Supply
+P0084,Educational Toys Item 84,Toys,Educational,38.3,BlueOak Wholesale
+P0085,Smartphones Electronics Item 85,Electronics,Smartphones,217.88,Meridian Imports
+P0086,Decor Home Item 86,Home & Kitchen,Decor,421.14,Coastal Sourcing Inc
+P0087,Outdoor Sports Item 87,Sports,Outdoor,323.61,Pacific Trade Co
+P0088,Audio Electronics Item 88,Electronics,Audio,1118.92,Coastal Sourcing Inc
+P0089,Laptops Electronics Item 89,Electronics,Laptops,1394.24,NorthStar Distribution
+P0090,Laptops Electronics Item 90,Electronics,Laptops,479.39,Pacific Trade Co

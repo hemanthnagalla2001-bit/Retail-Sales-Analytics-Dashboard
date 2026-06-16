@@ -1,0 +1,9 @@
+store_id,store_name,city,province,region
+ST001,Downtown Flagship,New York,New York,Northeast
+ST002,Riverside Mall,Chicago,Illinois,Midwest
+ST003,Sunset Plaza,Los Angeles,California,West
+ST004,Harbor View,Houston,Texas,South
+ST005,Lakeside Center,Seattle,Washington,West
+ST006,Midtown Square,Atlanta,Georgia,South
+ST007,Uptown Commons,Boston,Massachusetts,Northeast
+ST008,Capitol District,Denver,Colorado,Midwest

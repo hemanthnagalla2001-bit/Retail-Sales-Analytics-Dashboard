@@ -1,0 +1,21 @@
+product_id,product_name,category,sub_category,unit_price,supplier
+P0001,Men Apparel Item 1,Apparel,Men,84.61,Coastal Sourcing Inc
+P0002,Furniture Home Item 2,Home & Kitchen,Furniture,422.96,Coastal Sourcing Inc
+P0003,Skincare Beauty Item 3,Beauty,Skincare,117.2,NorthStar Distribution
+P0004,Team Sports Sports Item 4,Sports,Team Sports,316.57,Coastal Sourcing Inc
+P0005,Staples Grocery Item 5,Grocery,Staples,28.12,Pacific Trade Co
+P0006,Board Games Toys Item 6,Toys,Board Games,139.38,BlueOak Wholesale
+P0007,Accessories Electronics Item 7,Electronics,Accessories,1241.23,Meridian Imports
+P0008,Haircare Beauty Item 8,Beauty,Haircare,31.13,NorthStar Distribution
+P0009,Fragrance Beauty Item 9,Beauty,Fragrance,100.18,NorthStar Distribution
+P0010,Kids Apparel Item 10,Apparel,Kids,138.87,Meridian Imports
+P0011,Cookware Home Item 11,Home & Kitchen,Cookware,537.48,Anchor Point Trading
+P0012,Cycling Sports Item 12,Sports,Cycling,85.91,BlueOak Wholesale
+P0013,Haircare Beauty Item 13,Beauty,Haircare,22.74,NorthStar Distribution
+P0014,Staples Grocery Item 14,Grocery,Staples,45.2,BlueOak Wholesale
+P0015,Action Figures Toys Item 15,Toys,Action Figures,58.72,BlueOak Wholesale
+P0016,Laptops Electronics Item 16,Electronics,Laptops,316.63,Summit Goods Ltd
+P0017,Audio Electronics Item 17,Electronics,Audio,371.29,Summit Goods Ltd
+P0018,Makeup Beauty Item 18,Beauty,Makeup,55.27,Pacific Trade Co
+P0019,Staples Grocery Item 19,Grocery,Staples,20.12,Meridian Imports
+P0020,Organic Grocery Item 20,Grocery,Organic,48.68,Coastal Sourcing Inc

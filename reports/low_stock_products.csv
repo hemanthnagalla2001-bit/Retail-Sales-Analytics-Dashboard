@@ -1,0 +1,105 @@
+inventory_id,product_id,store_id,stock_on_hand,reorder_level,last_restock_date,product_name,category,units_below_reorder
+INV00467,P0059,ST003,1,45,2026-06-04,Haircare Beauty Item 59,Beauty,44
+INV00083,P0011,ST003,1,44,2026-06-07,Cookware Home Item 11,Home & Kitchen,43
+INV00403,P0051,ST003,0,41,2026-05-22,Team Sports Sports Item 51,Sports,41
+INV00404,P0051,ST004,8,49,2026-05-22,Team Sports Sports Item 51,Sports,41
+INV00311,P0039,ST007,3,43,2026-05-11,Outdoor Sports Item 39,Sports,40
+INV00193,P0025,ST001,9,45,2026-06-06,Makeup Beauty Item 25,Beauty,36
+INV00387,P0049,ST003,3,38,2026-06-14,Snacks Grocery Item 49,Grocery,35
+INV00422,P0053,ST006,0,35,2026-05-06,Decor Home Item 53,Home & Kitchen,35
+INV00017,P0003,ST001,13,47,2026-06-04,Skincare Beauty Item 3,Beauty,34
+INV00129,P0017,ST001,15,49,2026-06-04,Audio Electronics Item 17,Electronics,34
+INV00058,P0008,ST002,16,49,2026-05-18,Haircare Beauty Item 8,Beauty,33
+INV00478,P0060,ST006,11,44,2026-05-26,Haircare Beauty Item 60,Beauty,33
+INV00667,P0084,ST003,7,40,2026-05-15,Educational Toys Item 84,Toys,33
+INV00075,P0010,ST003,1,33,2026-06-03,Kids Apparel Item 10,Apparel,32
+INV00004,P0001,ST004,14,46,2026-05-30,Men Apparel Item 1,Apparel,32
+INV00416,P0052,ST008,7,38,2026-05-24,Beverages Grocery Item 52,Grocery,31
+INV00243,P0031,ST003,8,39,2026-06-12,Appliances Home Item 31,Home & Kitchen,31
+INV00211,P0027,ST003,0,30,2026-05-12,Fragrance Beauty Item 27,Beauty,30
+INV00195,P0025,ST003,9,38,2026-05-27,Makeup Beauty Item 25,Beauty,29
+INV00540,P0068,ST004,17,46,2026-05-18,Audio Electronics Item 68,Electronics,29
+INV00215,P0027,ST007,12,40,2026-06-10,Fragrance Beauty Item 27,Beauty,28
+INV00457,P0058,ST001,0,28,2026-06-04,Smartphones Electronics Item 58,Electronics,28
+INV00381,P0048,ST005,16,43,2026-05-10,Skincare Beauty Item 48,Beauty,27
+INV00354,P0045,ST002,11,37,2026-05-20,Makeup Beauty Item 45,Beauty,26
+INV00127,P0016,ST007,8,34,2026-05-26,Laptops Electronics Item 16,Electronics,26
+INV00344,P0043,ST008,7,33,2026-06-05,Outdoor Sports Item 43,Sports,26
+INV00458,P0058,ST002,11,37,2026-05-04,Smartphones Electronics Item 58,Electronics,26
+INV00629,P0079,ST005,21,46,2026-06-07,Men Apparel Item 79,Apparel,25
+INV00511,P0064,ST007,13,38,2026-05-17,Cookware Home Item 64,Home & Kitchen,25
+INV00346,P0044,ST002,17,42,2026-05-26,Footwear Apparel Item 44,Apparel,25
+INV00379,P0048,ST003,10,35,2026-06-07,Skincare Beauty Item 48,Beauty,25
+INV00267,P0034,ST003,24,48,2026-05-06,Fragrance Beauty Item 34,Beauty,24
+INV00439,P0055,ST007,8,32,2026-05-30,Outdoor Play Toys Item 55,Toys,24
+INV00571,P0072,ST003,24,48,2026-05-09,Men Apparel Item 72,Apparel,24
+INV00496,P0062,ST008,11,34,2026-05-15,Men Apparel Item 62,Apparel,23
+INV00645,P0081,ST005,2,25,2026-05-06,Team Sports Sports Item 81,Sports,23
+INV00107,P0014,ST003,23,45,2026-05-14,Staples Grocery Item 14,Grocery,22
+INV00320,P0040,ST008,1,23,2026-06-11,Women Apparel Item 40,Apparel,22
+INV00484,P0061,ST004,6,27,2026-06-03,Decor Home Item 61,Home & Kitchen,21
+INV00591,P0074,ST007,11,31,2026-05-10,Audio Electronics Item 74,Electronics,20
+INV00462,P0058,ST006,4,24,2026-05-05,Smartphones Electronics Item 58,Electronics,20
+INV00492,P0062,ST004,13,33,2026-05-20,Men Apparel Item 62,Apparel,20
+INV00507,P0064,ST003,15,35,2026-05-19,Cookware Home Item 64,Home & Kitchen,20
+INV00326,P0041,ST006,10,30,2026-05-18,Appliances Home Item 41,Home & Kitchen,20
+INV00546,P0069,ST002,18,38,2026-05-03,Snacks Grocery Item 69,Grocery,20
+INV00565,P0071,ST005,22,41,2026-05-07,Fragrance Beauty Item 71,Beauty,19
+INV00449,P0057,ST001,4,23,2026-06-04,Action Figures Toys Item 57,Toys,19
+INV00622,P0078,ST006,8,27,2026-06-14,Furniture Home Item 78,Home & Kitchen,19
+INV00196,P0025,ST004,27,45,2026-05-23,Makeup Beauty Item 25,Beauty,18
+INV00658,P0083,ST002,12,30,2026-05-10,Action Figures Toys Item 83,Toys,18
+INV00142,P0018,ST006,2,19,2026-05-05,Makeup Beauty Item 18,Beauty,17
+INV00003,P0001,ST003,26,43,2026-05-03,Men Apparel Item 1,Apparel,17
+INV00638,P0080,ST006,8,25,2026-05-20,Educational Toys Item 80,Toys,17
+INV00022,P0003,ST006,13,29,2026-05-25,Skincare Beauty Item 3,Beauty,16
+INV00238,P0030,ST006,3,19,2026-05-03,Furniture Home Item 30,Home & Kitchen,16
+INV00069,P0009,ST005,19,35,2026-05-28,Fragrance Beauty Item 9,Beauty,16
+INV00063,P0008,ST007,23,38,2026-05-27,Haircare Beauty Item 8,Beauty,15
+INV00452,P0057,ST004,20,35,2026-05-10,Action Figures Toys Item 57,Toys,15
+INV00373,P0047,ST005,22,37,2026-05-16,Kids Apparel Item 47,Apparel,15
+INV00643,P0081,ST003,8,23,2026-05-28,Team Sports Sports Item 81,Sports,15
+INV00231,P0029,ST007,27,42,2026-06-03,Fragrance Beauty Item 29,Beauty,15
+INV00384,P0048,ST008,10,24,2026-05-11,Skincare Beauty Item 48,Beauty,14
+INV00233,P0030,ST001,26,40,2026-05-05,Furniture Home Item 30,Home & Kitchen,14
+INV00001,P0001,ST001,22,35,2026-06-11,Men Apparel Item 1,Apparel,13
+INV00363,P0046,ST003,26,39,2026-06-12,Fragrance Beauty Item 46,Beauty,13
+INV00323,P0041,ST003,10,22,2026-05-28,Appliances Home Item 41,Home & Kitchen,12
+INV00284,P0036,ST004,19,31,2026-05-12,Cookware Home Item 36,Home & Kitchen,12
+INV00607,P0076,ST007,18,30,2026-05-18,Accessories Electronics Item 76,Electronics,12
+INV00126,P0016,ST006,28,39,2026-06-08,Laptops Electronics Item 16,Electronics,11
+INV00229,P0029,ST005,17,28,2026-05-12,Fragrance Beauty Item 29,Beauty,11
+INV00362,P0046,ST002,8,18,2026-06-12,Fragrance Beauty Item 46,Beauty,10
+INV00014,P0002,ST006,21,30,2026-06-05,Furniture Home Item 2,Home & Kitchen,9
+INV00578,P0073,ST002,6,15,2026-05-14,Fragrance Beauty Item 73,Beauty,9
+INV00453,P0057,ST005,30,39,2026-05-09,Action Figures Toys Item 57,Toys,9
+INV00018,P0003,ST002,32,41,2026-05-15,Skincare Beauty Item 3,Beauty,9
+INV00600,P0075,ST008,26,35,2026-05-30,Educational Toys Item 75,Toys,9
+INV00334,P0042,ST006,16,25,2026-05-31,Appliances Home Item 42,Home & Kitchen,9
+INV00391,P0049,ST007,17,26,2026-06-12,Snacks Grocery Item 49,Grocery,9
+INV00695,P0087,ST007,20,29,2026-06-07,Outdoor Sports Item 87,Sports,9
+INV00400,P0050,ST008,24,33,2026-05-15,Decor Home Item 50,Home & Kitchen,9
+INV00091,P0012,ST003,10,18,2026-06-09,Cycling Sports Item 12,Sports,8
+INV00133,P0017,ST005,41,49,2026-06-08,Audio Electronics Item 17,Electronics,8
+INV00189,P0024,ST005,13,20,2026-05-18,Makeup Beauty Item 24,Beauty,7
+INV00072,P0009,ST008,11,18,2026-06-01,Fragrance Beauty Item 9,Beauty,7
+INV00586,P0074,ST002,14,21,2026-05-09,Audio Electronics Item 74,Electronics,7
+INV00526,P0066,ST006,22,29,2026-05-06,Outdoor Play Toys Item 66,Toys,7
+INV00339,P0043,ST003,33,39,2026-05-03,Outdoor Sports Item 43,Sports,6
+INV00088,P0011,ST008,23,29,2026-06-11,Cookware Home Item 11,Home & Kitchen,6
+INV00489,P0062,ST001,11,17,2026-05-10,Men Apparel Item 62,Apparel,6
+INV00581,P0073,ST005,11,17,2026-05-23,Fragrance Beauty Item 73,Beauty,6
+INV00599,P0075,ST007,29,35,2026-05-04,Educational Toys Item 75,Toys,6
+INV00573,P0072,ST005,33,38,2026-05-17,Men Apparel Item 72,Apparel,5
+INV00691,P0087,ST003,16,21,2026-05-17,Outdoor Sports Item 87,Sports,5
+INV00556,P0070,ST004,25,30,2026-05-20,Footwear Apparel Item 70,Apparel,5
+INV00191,P0024,ST007,33,37,2026-05-28,Makeup Beauty Item 24,Beauty,4
+INV00420,P0053,ST004,23,27,2026-05-28,Decor Home Item 53,Home & Kitchen,4
+INV00527,P0066,ST007,25,28,2026-05-03,Outdoor Play Toys Item 66,Toys,3
+INV00357,P0045,ST005,12,15,2026-05-28,Makeup Beauty Item 45,Beauty,3
+INV00708,P0089,ST004,40,42,2026-05-03,Laptops Electronics Item 89,Electronics,2
+INV00392,P0049,ST008,16,18,2026-05-24,Snacks Grocery Item 49,Grocery,2
+INV00672,P0084,ST008,37,38,2026-06-13,Educational Toys Item 84,Toys,1
+INV00172,P0022,ST004,26,27,2026-05-20,Fitness Sports Item 22,Sports,1
+INV00653,P0082,ST005,17,17,2026-06-11,Women Apparel Item 82,Apparel,0
+INV00434,P0055,ST002,31,31,2026-05-31,Outdoor Play Toys Item 55,Toys,0

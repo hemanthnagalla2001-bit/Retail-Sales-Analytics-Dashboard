@@ -1,0 +1,21 @@
+customer_id,customer_name,gender,age_group,city,loyalty_tier,signup_date
+C00001,Joseph Davis,Female,26-35,Austin,Bronze,2025-05-09
+C00002,Margaret Brown,Female,18-25,Phoenix,Silver,2025-03-09
+C00003,John Brown,Female,56-65,Phoenix,Silver,2026-02-07
+C00004,Anthony Lee,Male,18-25,Houston,Gold,2025-07-28
+C00005,Anthony Rodriguez,Female,36-45,Austin,Silver,2024-07-29
+C00006,Mark Williams,Male,26-35,Chicago,Gold,2024-12-12
+C00007,Karen Gonzalez,Male,26-35,Austin,Gold,2025-01-07
+C00008,Matthew Perez,Male,36-45,Seattle,Gold,2024-03-17
+C00009,John Thompson,Male,56-65,Denver,Bronze,2024-10-01
+C00010,John Hernandez,Male,18-25,Phoenix,Bronze,2024-05-14
+C00011,Mary Hernandez,Female,46-55,Dallas,Bronze,2023-12-29
+C00012,Barbara Moore,Female,56-65,Boston,Bronze,2025-02-07
+C00013,Mary Garcia,Male,36-45,Austin,Bronze,2024-08-02
+C00014,Richard Thompson,Female,18-25,Chicago,Bronze,2024-11-15
+C00015,Betty Taylor,Male,56-65,Dallas,Platinum,2025-12-07
+C00016,Margaret Wilson,Female,36-45,Miami,Bronze,2025-08-11
+C00017,Lisa Davis,Female,56-65,Dallas,Bronze,2025-02-26
+C00018,Susan Garcia,Male,18-25,Atlanta,Silver,2025-04-25
+C00019,Joseph Rodriguez,Male,26-35,Phoenix,Bronze,2024-07-29
+C00020,Elizabeth Garcia,Male,66+,Miami,Silver,2025-05-23
